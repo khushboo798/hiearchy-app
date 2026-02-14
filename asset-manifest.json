@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/hiearchy-app/static/css/main.a9f8cef0.css",
+    "main.js": "/hiearchy-app/static/js/main.b81cc53f.js",
+    "static/js/453.f003c2d6.chunk.js": "/hiearchy-app/static/js/453.f003c2d6.chunk.js",
+    "index.html": "/hiearchy-app/index.html",
+    "main.a9f8cef0.css.map": "/hiearchy-app/static/css/main.a9f8cef0.css.map",
+    "main.b81cc53f.js.map": "/hiearchy-app/static/js/main.b81cc53f.js.map",
+    "453.f003c2d6.chunk.js.map": "/hiearchy-app/static/js/453.f003c2d6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a9f8cef0.css",
+    "static/js/main.b81cc53f.js"
+  ]
+}
